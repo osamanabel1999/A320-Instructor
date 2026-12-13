@@ -24,20 +24,20 @@
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleURLTypes</key>
-	<array>        <dict>
-        <key>CFBundleTypeRole</key>
-        <string>Editor</string>
-        <key>CFBundleURLName</key>
-        <string>a320instructor.com</string>
-        <key>CFBundleURLSchemes</key>
-        <array>
-        <string>a320instructor</string>
-        </array>
-        </dict>
-    </array>
-    <key>FlutterDeepLinkingEnabled</key>
-    <true/>
-
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>a320instructor.com</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>a320instructor</string>
+			</array>
+		</dict>
+	</array>
+	<key>FlutterDeepLinkingEnabled</key>
+	<true/>
 
 	<key>CFBundleVersion</key>
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
@@ -67,11 +67,6 @@
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 
-
-
-
-
-
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIMainStoryboardFile</key>
@@ -91,6 +86,12 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>This app may access your photo library if you choose to attach a screenshot when contacting support.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>This app may access your camera if you choose to capture a screenshot or image for technical support inquiries.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>This app does not actively track your location; this permission is included only for standard system framework compatibility.</string>
 
 </dict>
 </plist>
