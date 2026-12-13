@@ -12,5 +12,3 @@ export '/memory_items_menu/memory_items_menu_widget.dart'
 export '/memory_items_page/memory_items_page_widget.dart'
     show MemoryItemsPageWidget;
 export '/ecam/ecam_widget.dart' show EcamWidget;
-export '/privacy/privacy_widget.dart' show PrivacyWidget;
-export '/terms_o_fuse/terms_o_fuse_widget.dart' show TermsOFuseWidget;

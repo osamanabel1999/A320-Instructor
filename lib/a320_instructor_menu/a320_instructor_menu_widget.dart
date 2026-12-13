@@ -1,8 +1,12 @@
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/custom_code/widgets/index.dart' as custom_widgets;
 import '/index.dart';
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'a320_instructor_menu_model.dart';
 export 'a320_instructor_menu_model.dart';
 
@@ -70,10 +74,15 @@ class _A320InstructorMenuWidgetState extends State<A320InstructorMenuWidget> {
                       context.pushNamed(ExmasMenuWidget.routeName);
                     },
                     onPrivacyPolicyTap: () async {
-                      context.pushNamed(PrivacyWidget.routeName);
+                      await launchURL(
+                          'https://doc-hosting.flycricket.io/a320-instructor-privacy-policy/02599773-dc9b-4f23-ae6e-062fc37cb4fb/privacy');
                     },
                     onTermsOfUseTap: () async {
-                      context.pushNamed(TermsOFuseWidget.routeName);
+                      await launchURL(
+                          'https://doc-hosting.flycricket.io/a320-instructor-terms-of-use/08f2d2e2-8a7d-440f-b71a-889c42f342a0/terms');
+                    },
+                    onContactUsTap: () async {
+                      await launchURL('https://discord.com/invite/3jJkuQeKaz');
                     },
                   ),
                 ),

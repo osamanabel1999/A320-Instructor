@@ -3,7 +3,7 @@ import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import 'index.dart'; // Imports other custom widgets
 import '/custom_code/actions/index.dart'; // Imports custom actions
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide RepeatMode;
 // Begin custom widget code
 // DO NOT REMOVE OR MODIFY THE CODE ABOVE!
 
@@ -33,7 +33,7 @@ class _AfterStartFlowWidgetState extends State<AfterStartFlowWidget> {
   final Color textColor = Colors.white; // لون النص
 
   // نمط الخط للـ Items
-  TextStyle get itemTextStyle => GoogleFonts.robotoCondensed(
+  TextStyle get itemTextStyle => GoogleFonts.roboto(
         color: textColor,
         fontSize: 16.0,
         fontWeight: FontWeight.w500,

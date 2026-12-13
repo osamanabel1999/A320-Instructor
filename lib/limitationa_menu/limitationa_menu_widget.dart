@@ -1,11 +1,13 @@
-import '/flutter_flow/flutter_flow_ad_banner.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/custom_code/widgets/index.dart' as custom_widgets;
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'limitationa_menu_model.dart';
 export 'limitationa_menu_model.dart';
 
@@ -84,132 +86,133 @@ class _LimitationaMenuWidgetState extends State<LimitationaMenuWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: Container(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: Container(
+                width: double.infinity,
+                height: double.infinity,
+                child: custom_widgets.A320LimitationsMenu(
                   width: double.infinity,
                   height: double.infinity,
-                  child: custom_widgets.A320LimitationsMenu(
-                    width: double.infinity,
-                    height: double.infinity,
-                    onSpeedsTap: () async {
-                      FFAppState().TapNumber = 1;
-                      safeSetState(() {});
+                  onSpeedsTap: () async {
+                    FFAppState().TapNumber = 1;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onPressTap: () async {
-                      FFAppState().TapNumber = 2;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onPressTap: () async {
+                    FFAppState().TapNumber = 2;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onAirTap: () async {
-                      FFAppState().TapNumber = 3;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onAirTap: () async {
+                    FFAppState().TapNumber = 3;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onFuelTap: () async {
-                      FFAppState().TapNumber = 4;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onFuelTap: () async {
+                    FFAppState().TapNumber = 4;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onHydTap: () async {
-                      FFAppState().TapNumber = 5;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onHydTap: () async {
+                    FFAppState().TapNumber = 5;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onElecTap: () async {
-                      FFAppState().TapNumber = 6;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onElecTap: () async {
+                    FFAppState().TapNumber = 6;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onWeightTap: () async {
-                      FFAppState().TapNumber = 7;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onWeightTap: () async {
+                    FFAppState().TapNumber = 7;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onAutopilotTap: () async {
-                      FFAppState().TapNumber = 8;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onAutopilotTap: () async {
+                    FFAppState().TapNumber = 8;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onAutolandTap: () async {
-                      FFAppState().TapNumber = 9;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onAutolandTap: () async {
+                    FFAppState().TapNumber = 9;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onControlsTap: () async {
-                      FFAppState().TapNumber = 10;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onControlsTap: () async {
+                    FFAppState().TapNumber = 10;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onApuTap: () async {
-                      FFAppState().TapNumber = 11;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onApuTap: () async {
+                    FFAppState().TapNumber = 11;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onNavTap: () async {
-                      FFAppState().TapNumber = 12;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onNavTap: () async {
+                    FFAppState().TapNumber = 12;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onOxygenTap: () async {
-                      FFAppState().TapNumber = 13;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onOxygenTap: () async {
+                    FFAppState().TapNumber = 13;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onBrakesTap: () async {
-                      FFAppState().TapNumber = 14;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onBrakesTap: () async {
+                    FFAppState().TapNumber = 14;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onPowerTap: () async {
-                      FFAppState().TapNumber = 15;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onPowerTap: () async {
+                    FFAppState().TapNumber = 15;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onAirportTap: () async {
-                      FFAppState().TapNumber = 16;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onAirportTap: () async {
+                    FFAppState().TapNumber = 16;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                    onOpsTap: () async {
-                      FFAppState().TapNumber = 17;
-                      safeSetState(() {});
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onOpsTap: () async {
+                    FFAppState().TapNumber = 17;
+                    safeSetState(() {});
 
-                      context.pushNamed(LimitationaPageWidget.routeName);
-                    },
-                  ),
+                    context.pushNamed(LimitationaPageWidget.routeName);
+                  },
+                  onPrivacyPolicyTap: () async {
+                    await launchURL(
+                        'https://doc-hosting.flycricket.io/a320-instructor-privacy-policy/02599773-dc9b-4f23-ae6e-062fc37cb4fb/privacy');
+                  },
+                  onTermsOfUseTap: () async {
+                    await launchURL(
+                        'https://doc-hosting.flycricket.io/a320-instructor-terms-of-use/08f2d2e2-8a7d-440f-b71a-889c42f342a0/terms');
+                  },
+                  onContactUsTap: () async {
+                    await launchURL('https://discord.com/invite/3jJkuQeKaz');
+                  },
                 ),
               ),
-              FlutterFlowAdBanner(
-                width: MediaQuery.sizeOf(context).width * 1.0,
-                height: 50.0,
-                showsTestAd: true,
-                iOSAdUnitID: 'ca-app-pub-7880697829268273/6458552008',
-                androidAdUnitID: 'ca-app-pub-7880697829268273/7061187239',
-              ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

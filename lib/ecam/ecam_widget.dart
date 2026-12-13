@@ -1,10 +1,12 @@
-import '/flutter_flow/flutter_flow_ad_banner.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_web_view.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'ecam_model.dart';
 export 'ecam_model.dart';
 
@@ -85,30 +87,20 @@ class _EcamWidgetState extends State<EcamWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: FlutterFlowWebView(
-                  content: 'https://www.ipadecam.co.uk',
-                  bypass: false,
-                  width: MediaQuery.sizeOf(context).width * 1.0,
-                  height: MediaQuery.sizeOf(context).height * 1.0,
-                  verticalScroll: false,
-                  horizontalScroll: false,
-                ),
-              ),
-              FlutterFlowAdBanner(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: FlutterFlowWebView(
+                content: 'https://www.ipadecam.co.uk',
+                bypass: false,
                 width: MediaQuery.sizeOf(context).width * 1.0,
-                height: 50.0,
-                showsTestAd: true,
-                iOSAdUnitID: 'ca-app-pub-7880697829268273/6458552008',
-                androidAdUnitID: 'ca-app-pub-7880697829268273/7061187239',
+                height: MediaQuery.sizeOf(context).height * 1.0,
+                verticalScroll: false,
+                horizontalScroll: false,
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

@@ -1,9 +1,16 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+import 'package:page_transition/page_transition.dart';
 import 'package:provider/provider.dart';
 
+import '/main.dart';
+import '/flutter_flow/flutter_flow_theme.dart';
+import '/flutter_flow/lat_lng.dart';
+import '/flutter_flow/place.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import 'serialization_util.dart';
 
 import '/index.dart';
 
@@ -107,16 +114,6 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
           name: EcamWidget.routeName,
           path: EcamWidget.routePath,
           builder: (context, params) => EcamWidget(),
-        ),
-        FFRoute(
-          name: PrivacyWidget.routeName,
-          path: PrivacyWidget.routePath,
-          builder: (context, params) => PrivacyWidget(),
-        ),
-        FFRoute(
-          name: TermsOFuseWidget.routeName,
-          path: TermsOFuseWidget.routePath,
-          builder: (context, params) => TermsOFuseWidget(),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
@@ -254,6 +251,10 @@ class FFRoute {
                     duration: transitionInfo.duration,
                     reverseDuration: transitionInfo.duration,
                     alignment: transitionInfo.alignment,
+                    curve: transitionInfo.transitionType ==
+                            PageTransitionType.scale
+                        ? const Interval(0.0, 0.5)
+                        : Curves.linear,
                     child: child,
                   ).buildTransitions(
                     context,

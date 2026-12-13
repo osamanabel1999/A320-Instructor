@@ -1,7 +1,8 @@
-import '/flutter_flow/flutter_flow_ad_banner.dart';
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/custom_code/widgets/index.dart' as custom_widgets;
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -86,130 +87,120 @@ class _MemoryItemsPageWidgetState extends State<MemoryItemsPageWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              if (FFAppState().TapNumber == 23)
-                Expanded(
-                  child: Container(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            if (FFAppState().TapNumber == 23)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.EmergencyDescentWidget(
                     width: double.infinity,
                     height: double.infinity,
-                    child: custom_widgets.EmergencyDescentWidget(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
                   ),
                 ),
-              if (FFAppState().TapNumber == 24)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.UnreliableSpeedWidget(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().TapNumber == 25)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.WindshearAheadWidget(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().TapNumber == 26)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.WindShearWidget(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().TapNumber == 27)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.StallWarningLiftOffWidget(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().TapNumber == 28)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.StallRecoveryCOMWidget(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().TapNumber == 29)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.GpwsAlertsWidget(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().TapNumber == 30)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.LossOfBrakingWidget(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().TapNumber == 22)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.A320MemoryItemsWidget(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              if (FFAppState().TapNumber == 31)
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    height: double.infinity,
-                    child: custom_widgets.TcasWarningCorrectedWidget(
-                      width: double.infinity,
-                      height: double.infinity,
-                    ),
-                  ),
-                ),
-              FlutterFlowAdBanner(
-                width: MediaQuery.sizeOf(context).width * 1.0,
-                height: 50.0,
-                showsTestAd: true,
-                iOSAdUnitID: 'ca-app-pub-7880697829268273/6458552008',
-                androidAdUnitID: 'ca-app-pub-7880697829268273/7061187239',
               ),
-            ],
-          ),
+            if (FFAppState().TapNumber == 24)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.UnreliableSpeedWidget(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().TapNumber == 25)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.WindshearAheadWidget(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().TapNumber == 26)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.WindShearWidget(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().TapNumber == 27)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.StallWarningLiftOffWidget(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().TapNumber == 28)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.StallRecoveryCOMWidget(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().TapNumber == 29)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.GpwsAlertsWidget(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().TapNumber == 30)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.LossOfBrakingWidget(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().TapNumber == 22)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.A320MemoryItemsWidget(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+            if (FFAppState().TapNumber == 31)
+              Expanded(
+                child: Container(
+                  width: double.infinity,
+                  height: double.infinity,
+                  child: custom_widgets.TcasWarningCorrectedWidget(
+                    width: double.infinity,
+                    height: double.infinity,
+                  ),
+                ),
+              ),
+          ],
         ),
       ),
     );

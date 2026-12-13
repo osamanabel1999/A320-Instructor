@@ -1,10 +1,13 @@
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/custom_code/widgets/index.dart' as custom_widgets;
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'memory_items_menu_model.dart';
 export 'memory_items_menu_model.dart';
 
@@ -83,83 +86,91 @@ class _MemoryItemsMenuWidgetState extends State<MemoryItemsMenuWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: Container(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: Container(
+                width: double.infinity,
+                height: double.infinity,
+                child: custom_widgets.MemoryItemsDashboard(
                   width: double.infinity,
                   height: double.infinity,
-                  child: custom_widgets.MemoryItemsDashboard(
-                    width: double.infinity,
-                    height: double.infinity,
-                    onEGPWS: () async {
-                      FFAppState().TapNumber = 22;
-                      safeSetState(() {});
+                  onEGPWS: () async {
+                    FFAppState().TapNumber = 22;
+                    safeSetState(() {});
 
-                      context.pushNamed(MemoryItemsPageWidget.routeName);
-                    },
-                    onEmerDescent: () async {
-                      FFAppState().TapNumber = 23;
-                      safeSetState(() {});
+                    context.pushNamed(MemoryItemsPageWidget.routeName);
+                  },
+                  onEmerDescent: () async {
+                    FFAppState().TapNumber = 23;
+                    safeSetState(() {});
 
-                      context.pushNamed(MemoryItemsPageWidget.routeName);
-                    },
-                    onUnreliableSpeed: () async {
-                      FFAppState().TapNumber = 24;
-                      safeSetState(() {});
+                    context.pushNamed(MemoryItemsPageWidget.routeName);
+                  },
+                  onUnreliableSpeed: () async {
+                    FFAppState().TapNumber = 24;
+                    safeSetState(() {});
 
-                      context.pushNamed(MemoryItemsPageWidget.routeName);
-                    },
-                    onWindshearAhead: () async {
-                      FFAppState().TapNumber = 25;
-                      safeSetState(() {});
+                    context.pushNamed(MemoryItemsPageWidget.routeName);
+                  },
+                  onWindshearAhead: () async {
+                    FFAppState().TapNumber = 25;
+                    safeSetState(() {});
 
-                      context.pushNamed(MemoryItemsPageWidget.routeName);
-                    },
-                    onWindshear: () async {
-                      FFAppState().TapNumber = 26;
-                      safeSetState(() {});
+                    context.pushNamed(MemoryItemsPageWidget.routeName);
+                  },
+                  onWindshear: () async {
+                    FFAppState().TapNumber = 26;
+                    safeSetState(() {});
 
-                      context.pushNamed(MemoryItemsPageWidget.routeName);
-                    },
-                    onStallLiftOff: () async {
-                      FFAppState().TapNumber = 27;
-                      safeSetState(() {});
+                    context.pushNamed(MemoryItemsPageWidget.routeName);
+                  },
+                  onStallLiftOff: () async {
+                    FFAppState().TapNumber = 27;
+                    safeSetState(() {});
 
-                      context.pushNamed(MemoryItemsPageWidget.routeName);
-                    },
-                    onStallRecovery: () async {
-                      FFAppState().TapNumber = 28;
-                      safeSetState(() {});
+                    context.pushNamed(MemoryItemsPageWidget.routeName);
+                  },
+                  onStallRecovery: () async {
+                    FFAppState().TapNumber = 28;
+                    safeSetState(() {});
 
-                      context.pushNamed(MemoryItemsPageWidget.routeName);
-                    },
-                    onGPWSAlerts: () async {
-                      FFAppState().TapNumber = 29;
-                      safeSetState(() {});
+                    context.pushNamed(MemoryItemsPageWidget.routeName);
+                  },
+                  onGPWSAlerts: () async {
+                    FFAppState().TapNumber = 29;
+                    safeSetState(() {});
 
-                      context.pushNamed(MemoryItemsPageWidget.routeName);
-                    },
-                    onLossOfBraking: () async {
-                      FFAppState().TapNumber = 30;
-                      safeSetState(() {});
+                    context.pushNamed(MemoryItemsPageWidget.routeName);
+                  },
+                  onLossOfBraking: () async {
+                    FFAppState().TapNumber = 30;
+                    safeSetState(() {});
 
-                      context.pushNamed(MemoryItemsPageWidget.routeName);
-                    },
-                    onTCAS: () async {
-                      FFAppState().TapNumber = 31;
-                      safeSetState(() {});
+                    context.pushNamed(MemoryItemsPageWidget.routeName);
+                  },
+                  onTCAS: () async {
+                    FFAppState().TapNumber = 31;
+                    safeSetState(() {});
 
-                      context.pushNamed(MemoryItemsPageWidget.routeName);
-                    },
-                  ),
+                    context.pushNamed(MemoryItemsPageWidget.routeName);
+                  },
+                  onPrivacyPolicyTap: () async {
+                    await launchURL(
+                        'https://doc-hosting.flycricket.io/a320-instructor-privacy-policy/02599773-dc9b-4f23-ae6e-062fc37cb4fb/privacy');
+                  },
+                  onTermsOfUseTap: () async {
+                    await launchURL(
+                        'https://doc-hosting.flycricket.io/a320-instructor-terms-of-use/08f2d2e2-8a7d-440f-b71a-889c42f342a0/terms');
+                  },
+                  onContactUsTap: () async {
+                    await launchURL('https://discord.com/invite/3jJkuQeKaz');
+                  },
                 ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

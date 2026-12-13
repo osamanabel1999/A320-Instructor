@@ -1,10 +1,13 @@
 import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/flutter_flow_widgets.dart';
+import 'dart:ui';
 import '/custom_code/widgets/index.dart' as custom_widgets;
 import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:provider/provider.dart';
 import 'exmas_menu_model.dart';
 export 'exmas_menu_model.dart';
 
@@ -83,47 +86,44 @@ class _ExmasMenuWidgetState extends State<ExmasMenuWidget> {
           centerTitle: true,
           elevation: 2.0,
         ),
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: Container(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: Container(
+                width: double.infinity,
+                height: double.infinity,
+                child: custom_widgets.ExamSelectionDashboard(
                   width: double.infinity,
                   height: double.infinity,
-                  child: custom_widgets.ExamSelectionDashboard(
-                    width: double.infinity,
-                    height: double.infinity,
-                    onStage1: () async {
-                      FFAppState().TapNumber = 18;
-                      safeSetState(() {});
+                  onStage1: () async {
+                    FFAppState().TapNumber = 18;
+                    safeSetState(() {});
 
-                      context.pushNamed(ExmasPageWidget.routeName);
-                    },
-                    onStage2: () async {
-                      FFAppState().TapNumber = 19;
-                      safeSetState(() {});
+                    context.pushNamed(ExmasPageWidget.routeName);
+                  },
+                  onStage2: () async {
+                    FFAppState().TapNumber = 19;
+                    safeSetState(() {});
 
-                      context.pushNamed(ExmasPageWidget.routeName);
-                    },
-                    onStage3: () async {
-                      FFAppState().TapNumber = 20;
-                      safeSetState(() {});
+                    context.pushNamed(ExmasPageWidget.routeName);
+                  },
+                  onStage3: () async {
+                    FFAppState().TapNumber = 20;
+                    safeSetState(() {});
 
-                      context.pushNamed(ExmasPageWidget.routeName);
-                    },
-                    onFinal: () async {
-                      FFAppState().TapNumber = 21;
-                      safeSetState(() {});
+                    context.pushNamed(ExmasPageWidget.routeName);
+                  },
+                  onFinal: () async {
+                    FFAppState().TapNumber = 21;
+                    safeSetState(() {});
 
-                      context.pushNamed(ExmasPageWidget.routeName);
-                    },
-                  ),
+                    context.pushNamed(ExmasPageWidget.routeName);
+                  },
                 ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );
