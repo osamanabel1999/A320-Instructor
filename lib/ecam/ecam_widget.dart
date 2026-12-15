@@ -49,7 +49,7 @@ class _EcamWidgetState extends State<EcamWidget> {
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
         appBar: AppBar(
-          backgroundColor: Color(0xCCA5AEB2),
+          backgroundColor: Color(0xCC84A9BC),
           automaticallyImplyLeading: false,
           leading: FlutterFlowIconButton(
             borderColor: Colors.transparent,
@@ -92,7 +92,7 @@ class _EcamWidgetState extends State<EcamWidget> {
           children: [
             Expanded(
               child: FlutterFlowWebView(
-                content: 'https://www.ipadecam.co.uk',
+                content: 'https://a330-hydraulic-system-njvi.vercel.app',
                 bypass: false,
                 width: MediaQuery.sizeOf(context).width * 1.0,
                 height: MediaQuery.sizeOf(context).height * 1.0,

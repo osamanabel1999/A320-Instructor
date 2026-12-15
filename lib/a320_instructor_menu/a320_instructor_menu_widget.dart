@@ -49,46 +49,43 @@ class _A320InstructorMenuWidgetState extends State<A320InstructorMenuWidget> {
       child: Scaffold(
         key: scaffoldKey,
         backgroundColor: FlutterFlowTheme.of(context).primaryBackground,
-        body: SafeArea(
-          top: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.max,
-            children: [
-              Expanded(
-                child: Container(
+        body: Column(
+          mainAxisSize: MainAxisSize.max,
+          children: [
+            Expanded(
+              child: Container(
+                width: double.infinity,
+                height: 1.0,
+                child: custom_widgets.A320InstructorMenu(
                   width: double.infinity,
                   height: 1.0,
-                  child: custom_widgets.A320InstructorMenu(
-                    width: double.infinity,
-                    height: 1.0,
-                    onLimitationsTap: () async {
-                      context.pushNamed(LimitationaMenuWidget.routeName);
-                    },
-                    onMemoryItemsTap: () async {
-                      context.pushNamed(MemoryItemsMenuWidget.routeName);
-                    },
-                    onEcamHandlingTap: () async {
-                      context.pushNamed(EcamWidget.routeName);
-                    },
-                    onExamsTap: () async {
-                      context.pushNamed(ExmasMenuWidget.routeName);
-                    },
-                    onPrivacyPolicyTap: () async {
-                      await launchURL(
-                          'https://doc-hosting.flycricket.io/a320-instructor-privacy-policy/02599773-dc9b-4f23-ae6e-062fc37cb4fb/privacy');
-                    },
-                    onTermsOfUseTap: () async {
-                      await launchURL(
-                          'https://doc-hosting.flycricket.io/a320-instructor-terms-of-use/08f2d2e2-8a7d-440f-b71a-889c42f342a0/terms');
-                    },
-                    onContactUsTap: () async {
-                      await launchURL('https://discord.com/invite/3jJkuQeKaz');
-                    },
-                  ),
+                  onLimitationsTap: () async {
+                    context.pushNamed(LimitationaMenuWidget.routeName);
+                  },
+                  onMemoryItemsTap: () async {
+                    context.pushNamed(MemoryItemsMenuWidget.routeName);
+                  },
+                  onEcamHandlingTap: () async {
+                    context.pushNamed(EcamWidget.routeName);
+                  },
+                  onExamsTap: () async {
+                    context.pushNamed(ExmasMenuWidget.routeName);
+                  },
+                  onPrivacyPolicyTap: () async {
+                    await launchURL(
+                        'https://doc-hosting.flycricket.io/a320-instructor-privacy-policy/02599773-dc9b-4f23-ae6e-062fc37cb4fb/privacy');
+                  },
+                  onTermsOfUseTap: () async {
+                    await launchURL(
+                        'https://doc-hosting.flycricket.io/a320-instructor-terms-of-use/08f2d2e2-8a7d-440f-b71a-889c42f342a0/terms');
+                  },
+                  onContactUsTap: () async {
+                    await launchURL('https://discord.com/invite/3jJkuQeKaz');
+                  },
                 ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );
